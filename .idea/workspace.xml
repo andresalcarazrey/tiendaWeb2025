@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1e023a39-c66f-4aa4-89aa-7fffe9acae0a" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/libraries/Gradle__snake_core_core_1_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/executionHistory/executionHistory.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/executionHistory/executionHistory.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/fileHashes.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/fileHashes.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/fileHashes/resourceHashesCache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/classAnalysis.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/classAnalysis.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/javaCompile.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/javaCompile.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/taskHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/6.7/javaCompile/taskHistory.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/checksums.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/md5-checksums.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.gradle/checksums/sha1-checksums.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/caches/build_file_checksums.ser" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/caches/build_file_checksums.ser" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/modules/core/snake.core.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/.idea/modules/core/snake.core.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/classes/java/main/com/iespolitecnico/snakegdx/GdxGameSnake.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/classes/java/main/com/iespolitecnico/snakegdx/GdxGameSnake.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/libs/core-1.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/libs/core-1.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/tmp/compileJava/source-classes-mapping.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/build/tmp/compileJava/source-classes-mapping.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/Controlador.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/Controlador.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/GdxGameSnake.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/GdxGameSnake.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/Serpiente.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/core/src/com/iespolitecnico/snakegdx/Serpiente.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../entornos/Android/snake/local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../../entornos/Android/snake/local.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.phpunit.result.cache" beforeDir="false" afterPath="$PROJECT_DIR$/.phpunit.result.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ClassCliente.php" beforeDir="false" afterPath="$PROJECT_DIR$/ClassCliente.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Test/ClassClienteTest.php" beforeDir="false" afterPath="$PROJECT_DIR$/Test/ClassClienteTest.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/buscarClientes.php" beforeDir="false" afterPath="$PROJECT_DIR$/buscarClientes.php" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" doNotAsk="true" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/composer.json</pharConfigPath>
+    <execution />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="composer.json" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration">
+    <include_path>
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/vendor/kint-php/kint" />
+      <path value="$PROJECT_DIR$/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/vendor/composer" />
+      <path value="$PROJECT_DIR$/vendor/webmozart/assert" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/instantiator" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/type-resolver" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/reflection-docblock" />
+      <path value="$PROJECT_DIR$/vendor/phpdocumentor/reflection-common" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/vendor/phpmailer/phpmailer" />
+      <path value="$PROJECT_DIR$/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/code-unit" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/vendor/phpspec/prophecy" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/code-unit-reverse-lookup" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/resource-operations" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/global-state" />
+    </include_path>
+  </component>
+  <component name="ProjectId" id="1o27fKy9m0Nj9EGZIpEukWvWeh1" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="settings.editor.selected.configurable" value="editor.preferences.fonts.default" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="RunManager">
+    <configuration name="phpunit.xml" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner scope="XML" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1e023a39-c66f-4aa4-89aa-7fffe9acae0a" name="Default Changelist" comment="" />
+      <created>1612472934029</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1612472934029</updated>
+      <workItem from="1612472935048" duration="5202000" />
+      <workItem from="1612980946724" duration="1694000" />
+      <workItem from="1613044115138" duration="435000" />
+      <workItem from="1613129358439" duration="1618000" />
+      <workItem from="1613405230849" duration="3012000" />
+      <workItem from="1613416921360" duration="3003000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="555" y="180" width="800" height="674" key="#Deployment" timestamp="1612474380828">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="555" y="180" width="800" height="674" key="#Deployment/0.0.1920.1040@0.0.1920.1040" timestamp="1612474380828" />
+    <state x="534" y="174" width="842" height="687" key="#Options" timestamp="1612474291777">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="534" y="174" width="842" height="687" key="#Options/0.0.1920.1040@0.0.1920.1040" timestamp="1612474291777" />
+    <state x="441" y="154" key="SettingsEditor" timestamp="1613417297363">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="441" y="154" key="SettingsEditor/0.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1613417297363" />
+  </component>
+</project>
